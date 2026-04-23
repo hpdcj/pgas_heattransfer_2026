@@ -1210,8 +1210,8 @@ class DistributedNode
 
     private SimulationConfig ReadConfigFromConsole()
     {
-        int width = ReadInt("Szerokość (kolumny)", 50);
-        int height = ReadInt("Wysokość (wiersze)", 25);
+        int width = ReadInt("Szerokość (kolumny)", 1000);
+        int height = ReadInt("Wysokość (wiersze)", 1000);
 
         int srcX = ReadInt("Pozycja źródła X (0..width-1)", width / 2);
         int srcY = ReadInt("Pozycja źródła Y (0..height-1)", height / 2);
@@ -1219,12 +1219,12 @@ class DistributedNode
         double sourceTemp = ReadDouble("Temperatura źródła (°C)", 50.0);
         double ambientTemp = ReadDouble("Temperatura otoczenia (°C)", 10.0);
 
-        double alpha = ReadDouble("Współczynnik dyfuzji α", 0.5);
+        double alpha = ReadDouble("Współczynnik dyfuzji α", 0.24);
         double dx = ReadDouble("Δx", 1.0);
         double dy = ReadDouble("Δy", 1.0);
         double dt = ReadDouble("Δt", 0.1);
 
-        int steps = ReadInt("Liczba kroków czasowych", 50);
+        int steps = ReadInt("Liczba kroków czasowych", 500);
 
         srcX = Math.Clamp(srcX, 0, width - 1);
         srcY = Math.Clamp(srcY, 0, height - 1);

@@ -5,9 +5,9 @@ use MemDiagnostics;
 
 var timer: stopwatch;
 
-config const nx = 50, ny = 50,
-             numSteps = 100,
-             alpha = 0.25,
+config const nx = 1000, ny = 1000,
+             numSteps = 500,
+             alpha = 0.24,
              debug = false,
              heatSourceX = -1,
              heatSourceY = -1,
